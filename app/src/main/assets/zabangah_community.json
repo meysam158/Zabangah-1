@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "lang": "en-gb",
+    "langLabel": "🇬🇧 انگلیسی • B1",
+    "author": "نیما صادقی",
+    "avatar": "ن",
+    "typeLabel": "اصلاح جمله",
+    "promptFa": "این جمله برای ایمیل کاری در لندن درست است؟",
+    "sentence": "I am working here since three years.",
+    "dir": "ltr",
+    "likes": 12,
+    "liked": false,
+    "replies": [
+      {
+        "author": "آرمین رضایی (سطح C1)",
+        "wrongPart": "am working ... since three years",
+        "rightPart": "have been working here for three years",
+        "noteFa": "برای مدت‌زمانِ از گذشته تا الان از Present Perfect Continuous و حرف اضافه for استفاده کن."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "lang": "ar-msa",
+    "langLabel": "🇸🇦 عربی فصیح • A2",
+    "author": "مریم کریمی",
+    "avatar": "م",
+    "typeLabel": "سؤال درسی",
+    "promptFa": "در عربی فصیح بین «شُكْراً جَزِيلاً» و «بَارَكَ اللّٰهُ فِيكَ» چه تفاوتی از نظر رسمیت وجود دارد؟",
+    "sentence": "شكراً جزيلاً على مساعدتك اليوم",
+    "dir": "rtl",
+    "likes": 9,
+    "liked": false,
+    "replies": [
+      {
+        "author": "حسین مرادی (سطح B2)",
+        "wrongPart": "",
+        "rightPart": "شكراً جزيلاً",
+        "noteFa": "«شكراً جزيلاً» رسمی و عمومی برای همه موقعیت‌هاست؛ «بارك الله فيك» صمیمی‌تر و دعایی است."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "lang": "fr",
+    "langLabel": "🇫🇷 فرانسوی • A1",
+    "author": "الهام نوری",
+    "avatar": "ا",
+    "typeLabel": "اصلاح جمله",
+    "promptFa": "آیا برای سفارش قهوه در پاریس این جمله مودبانه است؟",
+    "sentence": "Je veux un café, merci.",
+    "dir": "ltr",
+    "likes": 15,
+    "liked": false,
+    "replies": [
+      {
+        "author": "سارا احمدی (سطح B1)",
+        "wrongPart": "Je veux",
+        "rightPart": "Je voudrais un café, s'il vous plaît.",
+        "noteFa": "به جای Je veux (می‌خواهم) در کافه از Je voudrais استفاده کن تا محترمانه‌تر باشد."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "lang": "de",
+    "langLabel": "🇩🇪 آلمانی • A2",
+    "author": "رضا تهرانی",
+    "avatar": "ر",
+    "typeLabel": "اصلاح جمله",
+    "promptFa": "جای فعل در جمله با weil کجا قرار می‌گیرد؟",
+    "sentence": "Ich lerne Deutsch, weil ich mag Berlin.",
+    "dir": "ltr",
+    "likes": 8,
+    "liked": false,
+    "replies": [
+      {
+        "author": "کیانوش فرهادی (سطح B2)",
+        "wrongPart": "weil ich mag Berlin",
+        "rightPart": "weil ich Berlin mag",
+        "noteFa": "حرف ربط weil جمله پیرو می‌سازد و فعل صرف‌شده (mag) را به انتهای جمله می‌برد."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "lang": "ko",
+    "langLabel": "🇰🇷 کره‌ای • A1",
+    "author": "پریسا یوسفی",
+    "avatar": "پ",
+    "typeLabel": "سؤال درسی",
+    "promptFa": "چه زمانی باید به جای 안녕 (آن‌یونگ) از 안녕하세요 (آن‌یونگ‌هاسه‌يو) استفاده کنیم؟",
+    "sentence": "안녕하세요, 만나서 반갑습니다.",
+    "dir": "ltr",
+    "likes": 11,
+    "liked": false,
+    "replies": [
+      {
+        "author": "مینا شریفی (سطح B1)",
+        "wrongPart": "",
+        "rightPart": "안녕하세요",
+        "noteFa": "안녕 فقط برای دوستان صمیمی و هم‌سن است؛ برای بزرگ‌ترها و غریبه‌ها همیشه 안녕하세요 بگو."
+      }
+    ]
+  }
+]

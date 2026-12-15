@@ -1,0 +1,6 @@
+{
+  "name": "Zabangah",
+  "description": "Multilingual CEFR (A1-C2) language learning app with Persian RTL interface for English, Arabic, French, German, and Korean.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
